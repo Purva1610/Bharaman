@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Outdoors | Luxury Travel</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-text">LOADING</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-left">
+                <a href="#about" class="nav-link">ABOUT</a>
+                <a href="#explore" class="nav-link">EXPLORE</a>
+            </div>
+            
+            <a href="material-icons" class="logo">BRAHAMAN</a>
+            
+            <div class="nav-right">
+                <a href="#journal" class="nav-link">JOURNAL</a>
+                <a href="#inquiry" class="nav-link">ENQUIRE</a>
+            </div>
+
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span class="menu-line"></span>
+                <span class="menu-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="video-background">
+            <video autoplay muted loop playsinline>
+                <source src="../images/kashmir.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">The Great Outdoors</h1>
+            <p class="hero-tagline">Wander often. Wonder always.</p>
+            <a href="#inquiry" class="btn btn-primary">Plan Your Trip</a>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore the World</h2>
+                <p class="section-subtitle">Discover handpicked destinations for the ultimate adventure</p>
+            </div>
+            
+            <div class="destinations-grid" id="destinationsGrid">
+                <!-- Will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Section -->
+    <section id="inquiry" class="inquiry-section">
+        <div class="container">
+            <div class="inquiry-grid">
+                <div class="inquiry-content">
+                    <h2 class="inquiry-title">Start Your Journey</h2>
+                    <p class="inquiry-text">Fill out the form and one of our travel consultants will reach out within 24 hours to curate your perfect itinerary.</p>
+                    
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i>IND • NYC • LONDON • OSLO</p>
+                        <p><i class="fas fa-envelope"></i> bharaman@gamil.com</p>
+                        <p><i class="fas fa-phone"></i> +91 9876543210</p>
+                    </div>
+                </div>
+                
+                <div class="inquiry-form">
+                    <form id="travelInquiry">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" class="form-control" placeholder="FULL NAME" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" class="form-control" placeholder="EMAIL ADDRESS" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <select id="destination" name="destination" class="form-control" required>
+                                <option value="" disabled selected>SELECT DESTINATION</option>
+                                <!-- Will be populated by JavaScript -->
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" name="message" class="form-control" rows="4" placeholder="TELL US ABOUT YOUR DREAM TRIP..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-submit">
+                            <span class="btn-text">Send Inquiry</span>
+                            <span class="btn-loader"></span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">BHARAMAN</div>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">About</a>
+                    <a href="#" class="footer-link">Destinations</a>
+                    <a href="#" class="footer-link">Journal</a>
+                    <a href="#" class="footer-link">Contact</a>
+                </div>
+                <p class="copyright">© 2026 BHARAMAN THE GREAT OUTDOORS. LUXURY REDEFINED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        <div class="notification-content">
+            <span class="notification-message"></span>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
